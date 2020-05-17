@@ -2,7 +2,7 @@
 * [LinkedList](https://github.com/luk6233/interview/wiki/LinkedList)
 * HashSet
 * TreeSet
-* HashMap
+* [HashMap](https://github.com/luk6233/interview/wiki/HashMap)
 * TreeMap
 
 ![Collection](https://i.ibb.co/HHXMPJW/1-RDl-Vi7uv-Qy-BOKmiw-N-G0-FA.png)
