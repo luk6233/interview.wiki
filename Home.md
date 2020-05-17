@@ -30,7 +30,7 @@
 * Structure of jar file
 * Structure of war file
 ## Web/Serlet API
-HTTP
+* HTTP
 * Servlet, Filter, Listener
 * Request, Response, Cookies, Session
 * GET, POST, PUT
