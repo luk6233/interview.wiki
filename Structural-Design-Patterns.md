@@ -1,4 +1,4 @@
-**Стуктурные паттерны**
+**Структурные паттерны**
 
 [Guru](https://refactoring.guru/ru/design-patterns/structural-patterns)
 
