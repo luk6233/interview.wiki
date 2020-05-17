@@ -9,3 +9,16 @@ Java 8 позволяет вам передавать ссылки на мето
     .stream()
     .filter((s) -> s.startsWith("a"))
     .forEach(System.out::println);</pre></code>
+
+**Sorted**
+Операция Sorted является промежуточной операцией, которая возвращает отсортированное представление потока. Элементы сортируются в обычном порядке, если вы не предоставили свой компаратор:
+
+<pre><code>stringCollection
+    .stream()
+    .sorted()
+    .filter((s) -> s.startsWith("a"))
+    .forEach(System.out::println);
+
+// "aaa1", "aaa2"</pre></code>
+
+**Sorted** создает всего лишь отсортированное представление и не влияет на порядок элементов в исходной коллекции. Порядок строк в stringCollection остается нетронутым
