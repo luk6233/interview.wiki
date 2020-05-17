@@ -2,4 +2,4 @@ TreeMap — реализация Map основанная на красно-чё
 
 [Quizful](http://www.quizful.net/post/Java-TreeMap)
 
-[https://habr.com/ru/post/330644/](Красно-черное дерево)
+[Красно-черное дерево](habr.com)
