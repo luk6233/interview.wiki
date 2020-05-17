@@ -25,7 +25,7 @@
 * Group by
 * executeQuery, execute, executeUpdate
 ## General Topics
-* SOLID
+* [SOLID](https://github.com/luk6233/interview/wiki/SOLID)
 * [Design Patterns](https://github.com/luk6233/interview/wiki/Design-Patterns)
 * Build tools: dependency, scope
 * Structure of jar file
@@ -39,4 +39,6 @@
 * MVC
 * Request mapping, request param, path variable
 * Authorithation, Authentication
+
+### _Questions_
 
