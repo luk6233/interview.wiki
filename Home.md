@@ -2,7 +2,7 @@
 ## Java Core
 * [Exceptions](https://github.com/luk6233/interview/wiki/Exception)
 * Equals, HashCode
-* Collection, Maps
+* [Collection, Maps](https://github.com/luk6233/interview/wiki/Collection,-Map)
 * Lambdas, Functional Interfaces, Lambda Expression, Method Reference
 * Stream API
 * Interfaces, Abstract classes, Default methods, Inheritance
