@@ -1,4 +1,4 @@
-**Порождающие паттерни**
+**Порождающие паттерны**
 
 [Guru](https://refactoring.guru/ru/design-patterns/creational-patterns)
 
