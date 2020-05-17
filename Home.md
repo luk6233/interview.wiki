@@ -25,6 +25,7 @@
 * Group by
 * executeQuery, execute, executeUpdate
 ## General Topics
+* SOLID
 * [Design Patterns](https://github.com/luk6233/interview/wiki/Design-Patterns)
 * Build tools: dependency, scope
 * Structure of jar file
