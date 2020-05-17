@@ -14,8 +14,28 @@
 * Generics
 * Function, Consumer, Predicate, Supplier
 ## Spring Core
+* Dependency Injection/Invertion of control
+* Application Context
+* Java config, XML config
+* Qualifiers
 ## JDBC/SQL
+* Connection, Statement, Result Set
+* Prepared statement
+* Inner Join, Left join
+* Group by
+* executeQuery, execute, executeUpdate
 ## General Topics
+* Proxy Pattern, Decorator Pattern
+* Build tools: dependency, scope
+* Structure of jar file
+* Structure of war file
 ## Web/Serlet API
+HTTP
+* Servlet, Filter, Listener
+* Request, Response, Cookies, Session
+* GET, POST, PUT
 ## Spring Web
+* MVC
+* Request mapping, request param, path variable
+* Authorithation, Authentication
 
