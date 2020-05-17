@@ -9,7 +9,7 @@
 * IO, Low and high level methods
 * Polymorphism, overriding methods
 * Enums
-* Comparator, Comparable
+* [Comaparator, Comparable](https://github.com/luk6233/interview/wiki/Comparator,-Comparable)
 * Reflection API, Annotations
 * Generics
 * Function, Consumer, Predicate, Supplier
