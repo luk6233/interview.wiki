@@ -1,6 +1,6 @@
 # Interiew
 ## Java Core
-* Exception
+* [Exceptions](https://github.com/luk6233/interview/wiki/Exception)
 * Equals, HashCode
 * Collections, Maps
 * Lambdas, Functional Interfaces, Lambda Expression, Method Reference
