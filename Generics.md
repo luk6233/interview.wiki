@@ -1,3 +1,5 @@
+[JavaRush](https://javarush.ru/groups/posts/2295-chto-takoe-dzheneriki-v-java)
+
 T - type  
 E - element  
 K - key  
