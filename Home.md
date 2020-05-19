@@ -3,7 +3,7 @@
 * [Exceptions](https://github.com/luk6233/interview/wiki/Exception)
 * [Equals, HashCode](https://github.com/luk6233/interview/wiki/Equals,-HashCode)
 * [Collection, Maps](https://github.com/luk6233/interview/wiki/Collection,-Map)
-* Lambdas, Functional Interfaces, Lambda Expression, Method Reference
+* [Lambdas, Functional Interfaces, Lambda Expression, Method Reference](https://github.com/luk6233/interview/wiki/New-in-Java-8)
 * [Stream API](https://github.com/luk6233/interview/wiki/Stream-API)
 * Interfaces, Abstract classes, Default methods, Inheritance
 * IO, Low and high level methods
