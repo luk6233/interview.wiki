@@ -12,7 +12,7 @@
 * [Comaparator, Comparable](https://github.com/luk6233/interview/wiki/Comparator,-Comparable)
 * Reflection API, Annotations
 * Generics
-* [Function, Consumer, Predicate, Supplier](https://github.com/luk6233/interview/wiki/Function,-Consumer,-Predicate,-Supplier)
+* [Functional Interfaces](https://github.com/luk6233/interview/wiki/Function,-Consumer,-Predicate,-Supplier)
 ## Spring Core
 * Dependency Injection/Invertion of control
 * Application Context
