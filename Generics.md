@@ -1,3 +1,4 @@
+[Habr](https://habr.com/ru/company/sberbank/blog/416413/)
 [JavaRush](https://javarush.ru/groups/posts/2295-chto-takoe-dzheneriki-v-java)
 
 T - type  
