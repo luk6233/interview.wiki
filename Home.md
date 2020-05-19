@@ -1,7 +1,7 @@
 # Interiew
 ## Java Core
 * [Exceptions](https://github.com/luk6233/interview/wiki/Exception)
-* Equals, HashCode
+* [Equals, HashCode](https://github.com/luk6233/interview/wiki/Equals,-HashCode)
 * [Collection, Maps](https://github.com/luk6233/interview/wiki/Collection,-Map)
 * Lambdas, Functional Interfaces, Lambda Expression, Method Reference
 * [Stream API](https://github.com/luk6233/interview/wiki/Stream-API)
