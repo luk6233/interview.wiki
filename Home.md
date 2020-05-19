@@ -13,6 +13,7 @@
 * Reflection API, Annotations
 * Generics
 * [Functional Interfaces](https://github.com/luk6233/interview/wiki/Function,-Consumer,-Predicate,-Supplier)
+* [Garbage Collector](https://github.com/luk6233/interview/wiki/Garbage-Collector)
 * [ClassLoader](https://github.com/luk6233/interview/wiki/ClassLoader)
 ## Spring Core
 * Dependency Injection/Invertion of control
