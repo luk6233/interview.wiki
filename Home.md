@@ -21,7 +21,7 @@
 * Java config, XML config
 * Qualifiers
 ## JDBC/SQL
-* Connection, Statement, Result Set
+* [Connection, Statement, Result Set](https://github.com/luk6233/interview/wiki/Connection,-Statement,-Result-Set)
 * Prepared statement
 * Inner Join, Left join
 * Group by
