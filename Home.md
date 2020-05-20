@@ -23,7 +23,7 @@
 ## JDBC/SQL
 * [Connection, Statement, Result Set](https://github.com/luk6233/interview/wiki/Connection,-Statement,-Result-Set)
 * [Prepared statement](https://github.com/luk6233/interview/wiki/Prepared-statement)
-* Inner Join, Left join
+* [Inner Join, Left join](https://github.com/luk6233/interview/wiki/JOIN)
 * Group by
 * executeQuery, execute, executeUpdate
 ## General Topics
