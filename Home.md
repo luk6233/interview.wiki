@@ -11,7 +11,7 @@
 * Enums
 * [Comaparator, Comparable](https://github.com/luk6233/interview/wiki/Comparator,-Comparable)
 * Reflection API, Annotations
-* Generics
+* [Generics](https://github.com/luk6233/interview/wiki/Generics)
 * [Functional Interfaces](https://github.com/luk6233/interview/wiki/Function,-Consumer,-Predicate,-Supplier)
 * [Garbage Collector](https://github.com/luk6233/interview/wiki/Garbage-Collector)
 * [ClassLoader](https://github.com/luk6233/interview/wiki/ClassLoader)
