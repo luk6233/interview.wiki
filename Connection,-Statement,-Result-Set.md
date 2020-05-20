@@ -1,3 +1,5 @@
+[Javenue](http://www.javenue.info/post/java-jdbc-api)
+
 [Java-Online](http://java-online.ru/jdbc.xhtml)
 
 **JDBC** - Java DataBase Connectivity
