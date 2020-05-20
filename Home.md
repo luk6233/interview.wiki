@@ -22,7 +22,7 @@
 * Qualifiers
 ## JDBC/SQL
 * [Connection, Statement, Result Set](https://github.com/luk6233/interview/wiki/Connection,-Statement,-Result-Set)
-* Prepared statement
+* [Prepared statement](https://github.com/luk6233/interview/wiki/Prepared-statement)
 * Inner Join, Left join
 * Group by
 * executeQuery, execute, executeUpdate
