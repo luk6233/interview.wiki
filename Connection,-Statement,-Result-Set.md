@@ -1,3 +1,5 @@
+[Java-Online](http://java-online.ru/jdbc.xhtml)
+
 **JDBC** - Java DataBase Connectivity
 
 **JDBC** — платформенно-независимый стандарт взаимодействия Java-приложений с различными СУБД. **JDBC** реализован в виде пакета java.sql, входящего в состав Java SE (Standart Edition).
