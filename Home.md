@@ -25,7 +25,6 @@
 * [Prepared statement](https://github.com/luk6233/interview/wiki/Prepared-statement)
 * [Inner Join, Left join](https://github.com/luk6233/interview/wiki/JOIN)
 * Group by
-* executeQuery, execute, executeUpdate
 ## General Topics
 * [SOLID](https://github.com/luk6233/interview/wiki/SOLID)
 * [Design Patterns](https://github.com/luk6233/interview/wiki/Design-Patterns)
