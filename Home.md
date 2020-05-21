@@ -8,7 +8,7 @@
 * [Stream API](https://github.com/luk6233/interview/wiki/Stream-API)
 * [Interfaces, Abstract classes, Default methods](https://github.com/luk6233/interview/wiki/Interfaces,-Abstract-classes,-Default-methods)
 * [IO, Low and high level methods](https://github.com/luk6233/interview/wiki/Java-IO)
-* Enums
+* [Enums](https://github.com/luk6233/interview/wiki/Enum)
 * [Comaparator, Comparable](https://github.com/luk6233/interview/wiki/Comparator,-Comparable)
 * Reflection API, Annotations
 * [Generics](https://github.com/luk6233/interview/wiki/Generics)
