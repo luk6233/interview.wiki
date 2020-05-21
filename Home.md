@@ -7,7 +7,7 @@
 * [Lambdas, Functional Interfaces, Lambda Expression, Method Reference](https://github.com/luk6233/interview/wiki/New-in-Java-8)
 * [Stream API](https://github.com/luk6233/interview/wiki/Stream-API)
 * [Interfaces, Abstract classes, Default methods](https://github.com/luk6233/interview/wiki/Interfaces,-Abstract-classes,-Default-methods)
-* IO, Low and high level methods
+* [IO, Low and high level methods](https://github.com/luk6233/interview/wiki/Java-IO)
 * Polymorphism, overriding methods
 * Enums
 * [Comaparator, Comparable](https://github.com/luk6233/interview/wiki/Comparator,-Comparable)
