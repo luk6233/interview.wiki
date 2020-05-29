@@ -7,3 +7,5 @@
 4. [New in Java 8](https://github.com/luk6233/interview/wiki/New-in-Java-8)
 
 5. [Process and thread difference](https://github.com/luk6233/interview/wiki/Process-and-thread-difference)
+
+6. [Happens-before](https://github.com/luk6233/interview/wiki/Happens-before)
