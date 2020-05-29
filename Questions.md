@@ -5,3 +5,5 @@
 3. [HashSet](https://github.com/luk6233/interview/wiki/HashSet) and [TreeSet](https://github.com/luk6233/interview/wiki/TreeSet)
 
 4. [New in Java 8](https://github.com/luk6233/interview/wiki/New-in-Java-8)
+
+5. [Process and thread difference](https://github.com/luk6233/interview/wiki/Process-and-thread-difference)
