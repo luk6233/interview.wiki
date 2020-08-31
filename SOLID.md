@@ -1,3 +1,31 @@
+S - (single responsibility)  
+program-code-template should should have single responsibility for some functionality or data.
+
+O - (open/close)  
+program entities should be flexible for extension but forbidden for changing
+
+L - (Liskov substitution)  
+Functions which use some parameters with base type T should also work with parameters with subtype of type T.
+Example:
+we have:
+- T type
+- S subtype of T
+- function f(T)
+- two reference x of type T and y of type S.
+Liskov substitution tells us that this function should work with x as well as with y.
+
+I - (Interface segregation)  
+Separate interfaces by functionality. More specific interfaces is better than creation of general-purpose interfaces.
+
+D - (Dependency inversion)  
+Uses for decreasing dependencies between modules.
+Try to create each module apart from another modules.
+Class members should be interfaces or abstraction
+All concrete class packages must connect only through interfaces/abstract classes
+No class should derive from a concrete class
+No method should override an implemented method
+
+
 **Single Responsibility Principle** - принцип единственной ответственности  
 Класс должен быть ответственен лишь за что-то одно. Если класс отвечает за решение нескольких задач, его подсистемы, реализующие решение этих задач, оказываются связанными друг с другом. Изменения в одной такой подсистеме ведут к изменениям в другой.
 
