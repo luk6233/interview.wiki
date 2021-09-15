@@ -31,6 +31,7 @@
 * Build tools: dependency, scope
 * Structure of jar file
 * Structure of war file
+* Monolith vs Microservices
 ## Web/Serlet API
 * HTTP
 * Servlet, Filter, Listener
