@@ -32,6 +32,7 @@
 * Structure of jar file
 * Structure of war file
 * [Monolith vs Microservices](https://github.com/luk6233/interview/wiki/Monolith-vs-Microservices)
+* [RESTful API](https://github.com/luk6233/interview/wiki/REST)
 ## Web/Serlet API
 * HTTP
 * Servlet, Filter, Listener
